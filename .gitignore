@@ -1,0 +1,21 @@
+# Virtual Environments
+langenv/
+venv/
+env/
+.env
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Vector Database and Sample Data
+chroma_db/
+sample_docs/
+sample_knowledge/
+
+# OS/Editor Files
+.DS_Store
+.idea/
+.vscode/
